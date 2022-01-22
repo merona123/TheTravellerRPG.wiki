@@ -1,4 +1,4 @@
-## _The Traveller RPG_
+## _The Traveller RPG - Classic and New world_
 
 ### 📚 게임 정보
 
