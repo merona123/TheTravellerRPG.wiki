@@ -12,6 +12,8 @@
 
 * [시스템](https://github.com/merona123/The-Traveller/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C)
 
+* [몹 밸런스](https://github.com/merona123/TheTravellerRPG/wiki/%EB%AA%B9-%EB%B0%B8%EB%9F%B0%EC%8A%A4)
+
 
 ### 💡 도움말
 
